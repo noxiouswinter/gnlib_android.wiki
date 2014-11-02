@@ -41,7 +41,7 @@ public class Activity_2 extends Activity {
 }
 ```
 
-The first activity will be launched and the method called into with the required parameters.
+The first Activity will be launched and the method called into with the required parameters.
 
 ## GNStateManager
 GNStateManager makes saving and retrieving the state/fields of an Activity etc as easy as just annotating the required fields and adding a call to the GNStateManager in the OnCreate and OnPause methods. Custom objects are supported and their fields can be selectively saved/retrieved too.
