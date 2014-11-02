@@ -14,7 +14,7 @@ public interface IPayload {
 }
 ```
 
-Implement the above interface on the Activity to launch into.
+Implement the above interface on the Activity to launch into. Also in onCreate, notify GNLauncher that the Activity is ready to be called into.
 ```java
 public class Activity_1 extends Activity implements IPayload {
 
