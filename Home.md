@@ -1,0 +1,42 @@
+## Prerequisits 
+
+1. Include the [gnlib-android-vX.X.X.jar](https://github.com/noxiouswinter/gnlib_android/releases) file under the libs folder of your app's module. Gradle/Maven dependency is in the works. 
+2. Include "compile 'com.google.code.gson:gson:1.7.2'" to the dependencies section of the Gradle build file of your app's module or include the [gson-1.7.2.jar](http://central.maven.org/maven2/com/google/code/gson/gson/1.7.2/gson-1.7.2.jar)
+
+## Using GNLauncher
+
+Define an interface with the methods you want to call on the Activity to launch.
+```java
+public interface IPayload {
+    public void sayHello(String name, int age);
+}
+```
+
+Implement the above interface on the Activity to launch into.
+```java
+public class Activity_1 extends Activity implements IPayload {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        //Notify GNLauncher when the Activity is ready. 
+        GNLauncher.get().ping(this);
+    }
+
+    @Override
+    public void sayHello(String name, int age) {
+        Log.d("gnlib_test", "Hello " + name + "! \nYour age is: " + age);
+    }
+}
+```
+
+In the other Activity, get a proxy to the above Activity and call any method with the desired parameters.
+```java
+public class Activity_2 extends Activity {
+    public void onClick(View v) {
+        ((IPayload)GNLauncher.get().getProxy(this, IPayload.class, Activity_1.class)).sayHello(name, age);
+    }
+}
+```
+
+The first activity will be launched and the method called into with the required parameters.
