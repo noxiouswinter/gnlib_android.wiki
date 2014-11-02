@@ -40,3 +40,41 @@ public class Activity_2 extends Activity {
 ```
 
 The first activity will be launched and the method called into with the required parameters.
+
+## Using GNStateManager
+
+In your Activity, annotate the fields you need to persist with the '@GNState' annotation.
+```java
+public class TestActivity extends Activity {
+
+    @GNState
+    private StudentInfo studentInfo;
+```
+Also annotate the **class definition and the required fields** of any custom object.
+```java
+@GNState
+public class StudentInfo {
+
+    @GNState
+    public String name;
+
+    @GNState
+    public int age = 0;
+}
+```
+In the onCreate method of the Activity, initialize GNStateManagerFactory(you need to do this only once anywhere) and pass in the Activity object to the retrieve function. 
+```java
+@Override
+protected void onCreate(Bundle savedInstanceState) {
+    GNStateManagerFactory.init(this);
+    GNStateManagerFactory.get().retrieve(this);
+}
+```
+Also in the onPause function, call the store function with the Activity object.
+```java
+@Override
+protected void onPause() {
+    LogGN.d("ON PAUSE");
+    GNStateManagerFactory.get().store(this);
+}
+```
