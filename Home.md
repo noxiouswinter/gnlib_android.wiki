@@ -4,7 +4,9 @@
 2. Include "compile 'com.google.code.gson:gson:1.7.2'" to the dependencies section of the Gradle build file of your app's module or include the [gson-1.7.2.jar](http://central.maven.org/maven2/com/google/code/gson/gson/1.7.2/gson-1.7.2.jar)
 
 ## GNLauncher
-GNLauncher makes sending objects/data to an Activity from another Activity etc as easy as calling a function in the Activity with the required data as parameters. It introduces type safety and removes all the hassles of having to serialize, attaching to the intent using string keys and undoing the same at the other end. You can also trigger different functionalities in the Activity directly by choosing which method to launch into with the data.
+GNLauncher makes sending objects/data to an Activity from another Activity etc as easy as calling a function in the Activity with the required data as parameters. It introduces type safety and removes all the hassles of having to serialize, attaching to the intent using string keys and undoing the same at the other end. 
+
+You can also trigger different functionalities in the Activity directly by choosing which method to launch into with the data.
 
 ### Usage
 Define an interface with the methods you want to call on the Activity to launch.
