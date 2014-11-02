@@ -74,7 +74,6 @@ Also in the onPause function, call the store function with the Activity object.
 ```java
 @Override
 protected void onPause() {
-    LogGN.d("ON PAUSE");
     GNStateManagerFactory.get().store(this);
 }
 ```
