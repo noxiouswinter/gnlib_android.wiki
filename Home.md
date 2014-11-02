@@ -3,8 +3,10 @@
 1. Include the [gnlib-android-vX.X.X.jar](https://github.com/noxiouswinter/gnlib_android/releases) file under the libs folder of your app's module. Gradle/Maven dependency is in the works. 
 2. Include "compile 'com.google.code.gson:gson:1.7.2'" to the dependencies section of the Gradle build file of your app's module or include the [gson-1.7.2.jar](http://central.maven.org/maven2/com/google/code/gson/gson/1.7.2/gson-1.7.2.jar)
 
-## Using GNLauncher
+## GNLauncher
+GNLauncher makes sending objects/data to an Activity from another Activity etc as easy as calling a function in tha Activity with the required data as parameters. It introduces type safety and removes all the hastles of having to serialize, attaching to the intent using string keys and undoing the same at the other end.
 
+### Usage
 Define an interface with the methods you want to call on the Activity to launch.
 ```java
 public interface IPayload {
@@ -41,8 +43,10 @@ public class Activity_2 extends Activity {
 
 The first activity will be launched and the method called into with the required parameters.
 
-## Using GNStateManager
+## GNStateManager
+GNStateManager makes saving and retrieving the state/fields of an Activity etc as easy as just annotating the required fields and adding a call to the GNStateManager in the OnCreate and OnPause methods. Custom objects are supported and their fields can be selectively saved/retrieved too.
 
+### Usage
 In your Activity, annotate the fields you need to persist with the '@GNState' annotation.
 ```java
 public class TestActivity extends Activity {
@@ -81,4 +85,5 @@ protected void onPause() {
     super.onPause();
 }
 ```
-This will work **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
+### Restrictions
+GNStateManager will work **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
