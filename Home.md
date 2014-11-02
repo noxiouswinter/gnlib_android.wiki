@@ -87,5 +87,5 @@ protected void onPause() {
     super.onPause();
 }
 ```
-### Restrictions
+### Limitations
 GNStateManager will work **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
