@@ -66,7 +66,10 @@ In the onCreate method of the Activity, initialize GNStateManagerFactory(you nee
 ```java
 @Override
 protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    //Required only once.
     GNStateManagerFactory.init(this);
+    //Populate this object with the state field objects.
     GNStateManagerFactory.get().retrieve(this);
 }
 ```
@@ -75,6 +78,7 @@ Also in the onPause function, call the store function with the Activity object.
 @Override
 protected void onPause() {
     GNStateManagerFactory.get().store(this);
+    super.onPause();
 }
 ```
 This will work **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
