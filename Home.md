@@ -78,4 +78,4 @@ protected void onPause() {
     GNStateManagerFactory.get().store(this);
 }
 ```
-This will work with **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
+This will work **only with SINGLE_TOP Activities** or classes that are singletons. The state objects like the StudentInfo in above example does not need to be singletons. 
