@@ -78,3 +78,4 @@ protected void onPause() {
     GNStateManagerFactory.get().store(this);
 }
 ```
+This will work with **only with SINGLE_TOP Activities** or classes that will only have a single instance. The state objects like the StudentInfo in above example can have multiple instances. 
