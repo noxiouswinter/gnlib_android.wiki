@@ -34,7 +34,7 @@ public class Activity_1 extends Activity implements IPayload {
 }
 ```
 
-In the other Activity, get a proxy to the above Activity and call any method with the desired parameters.
+In the other Activity(or anywhere outside Activity_1 and with a context), get a proxy to the above Activity and call any method with the desired parameters.
 ```java
 public class Activity_2 extends Activity {
     public void onClick(View v) {
