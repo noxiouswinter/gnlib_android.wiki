@@ -1,10 +1,11 @@
 ## Prerequisites 
 Include the following to the deoendencies section of the Gradle build file of your app's module.
-    a. "compile 'com.jinais.android:gnlib-android:1.0.1+@jar'"
-    b. "compile 'com.google.code.gson:gson:1.7.2'"
-Or alternatively include the binaries to the libs folder of your app's module
-    a. [gnlib-android-vX.X.X.jar](https://github.com/noxiouswinter/gnlib_android/releases)
-    b. [gson-1.7.2.jar](http://central.maven.org/maven2/com/google/code/gson/gson/1.7.2/gson-1.7.2.jar)
+* compile 'com.jinais.android:gnlib-android:1.0.1+@jar'
+* compile 'com.google.code.gson:gson:1.7.2'
+
+Or alternatively include the following jar files to the libs folder of your app's module.
+* [gnlib-android-vX.X.X.jar](https://github.com/noxiouswinter/gnlib_android/releases)
+* [gson-1.7.2.jar](http://central.maven.org/maven2/com/google/code/gson/gson/1.7.2/gson-1.7.2.jar)
 
 ## GNLauncher
 GNLauncher makes sending objects/data to an Activity from another Activity etc as easy as calling a function in the Activity with the required data as parameters. It introduces type safety and removes all the hassles of having to serialize, attaching to the intent using string keys and undoing the same at the other end. 
