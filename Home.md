@@ -1,5 +1,5 @@
 ## Prerequisites 
-Include the following to the deoendencies section of the Gradle build file of your app's module.
+Include the following to the dependencies section of the Gradle build file of your app's module.
 * compile 'com.jinais.android:gnlib-android:1.0.1+@jar'
 * compile 'com.google.code.gson:gson:1.7.2'
 
