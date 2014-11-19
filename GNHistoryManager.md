@@ -23,11 +23,11 @@ gnHistoryManager.stepIntoHistory(positionInHistory, this);
 ```
 The current state of the class will be captured temporarily and the state of the class switched to the corresponding state in history.
 
-The history can be stepped through backwards.
+The history can be stepped through backwards,
 ```java
 gnHistoryManager.stepBackInHistory(this);
 ```
-and forwards.
+and forward.
 ```java
 gnHistoryManager.stepForwardInHistory(this);
 ```
