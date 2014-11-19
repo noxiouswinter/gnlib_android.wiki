@@ -1,1 +1,40 @@
-##GNHistoryManager
+Mark the fields of your class representing it's State with the @GNState annotation.
+```java
+public class HistoryActivity extends Activity {
+
+    @GNState
+    String name;
+```
+Initialize GNHistoryManagerFactory and get an instance of GNHistoryManager.
+```java
+GNHistoryManagerFactory.init(this);
+GNHistoryManager gnHistoryManager = GNHistoryManager.get();
+```
+Somewhere in the class when the current State of the class makes sense to be captured as a part of it's history, add the current object to the history manager.
+```java
+gnHistoryManager.addHistory(this);
+```
+Somewhere in the future where the previously saved state needs to be retrieved, retrieve it as follows. The position in history will range from 1 to as many states have been added to history till then.
+```java
+gnHistoryManager.stepIntoHistory(positionInHistory, this);
+```
+The current state of the class will be captured temporarily and the state of the class switched to the corresponding state in history.
+
+The history can be stepped through backwards.
+```java
+gnHistoryManager.stepBackInHistory(this);
+```
+and forwards.
+```java
+gnHistoryManager.stepForwardInHistory(this);
+```
+
+Finally the history can be stepped out of.
+```java
+gnHistoryManager.stepOutOfHistory(this);
+```
+The temporarily stored state before stepping into history will be applied back to the class. 
+
+
+
+
