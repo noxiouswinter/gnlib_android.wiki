@@ -1,0 +1,1 @@
+Please see the [Setup](https://github.com/noxiouswinter/gnlib_android/wiki/Setup) page for instructions on how to add the dependencies. 
