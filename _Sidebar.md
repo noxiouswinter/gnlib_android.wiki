@@ -1,5 +1,5 @@
-* About GNLib
-* Setup
-* GNStateManager
-* GNHistoryManager
-* GNLauncher
+* [About GNLib](https://github.com/noxiouswinter/gnlib_android/wiki)
+* [Setup](https://github.com/noxiouswinter/gnlib_android/wiki/Setup)
+* [GNStateManager](https://github.com/noxiouswinter/gnlib_android/wiki/GNStateManager)
+* [GNHistoryManager](https://github.com/noxiouswinter/gnlib_android/wiki/GNHistoryManager)
+* [GNLauncher](https://github.com/noxiouswinter/gnlib_android/wiki/GNLauncher)
