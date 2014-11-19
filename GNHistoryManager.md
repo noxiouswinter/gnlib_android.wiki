@@ -11,7 +11,7 @@ public class HistoryActivity extends Activity {
 Initialize GNHistoryManagerFactory and get an instance of GNHistoryManager.
 ```java
 GNHistoryManagerFactory.init(this);
-GNHistoryManager gnHistoryManager = GNHistoryManager.get();
+GNHistoryManager gnHistoryManager = GNHistoryManagerFactory.get();
 ```
 Somewhere in the class when the current State of the class makes sense to be captured as a part of it's history, add the current object to the history manager.
 ```java
