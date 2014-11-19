@@ -1,4 +1,3 @@
-## GNLauncher
 GNLauncher makes sending objects/data to an Activity from another Activity etc as easy as calling a function in the Activity with the required data as parameters. It introduces type safety and removes all the hassles of having to serialize, attaching to the intent using string keys and undoing the same at the other end. 
 
 You can also trigger different functionalities in the Activity directly by choosing which method to launch into with the data.
