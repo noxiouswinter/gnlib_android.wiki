@@ -1,1 +1,1 @@
-Please see the [Setup](https://github.com/noxiouswinter/gnlib_android/wiki/Setup) page for instructions on how to add the dependencies. 
+Please see the [Setup](https://github.com/noxiouswinter/gnlib_android/wiki/Setup) page for instructions on how to add the dependencies. Links to other sections are listed on the right side. 
