@@ -1,3 +1,4 @@
+* About GNLib
 * Setup
 * GNStateManager
 * GNHistoryManager
