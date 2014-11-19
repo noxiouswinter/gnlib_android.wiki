@@ -1,3 +1,6 @@
+GNHistoryManager helps in storing and retrieving the History of the State of a class. You can use it to switch back and forth from History or to step through it. The history will also persist across sessions.
+
+###Usage
 Mark the fields of your class representing it's State with the @GNState annotation.
 ```java
 public class HistoryActivity extends Activity {
