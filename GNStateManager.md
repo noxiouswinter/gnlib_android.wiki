@@ -1,4 +1,4 @@
-GNStateManager makes saving and retrieving the state/fields of an Activity etc as easy as just annotating the required fields and adding a call to the GNStateManager in the OnCreate and OnPause methods. Custom objects are supported and their fields can be selectively saved/retrieved too.
+GNStateManager makes saving and retrieving the state/fields of an Activity etc as easy as annotating the required fields and adding a call to the GNStateManager in the OnCreate and OnPause methods. Custom objects are supported and their fields can be selectively saved/retrieved too.
 
 ### Usage
 In your Activity, annotate the fields you need to persist with the '@GNState' annotation.
