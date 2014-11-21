@@ -17,11 +17,11 @@ Somewhere in the class when the current State of the class makes sense to be cap
 ```java
 gnHistoryManager.addHistory(this);
 ```
-Somewhere in the future where the previously saved state needs to be retrieved, retrieve it as follows. The position in history will range from 1 to as many states have been added to history till then.
+Somewhere in the future where the previously saved State needs to be retrieved, retrieve it as follows. The position in history will range from 1 to as many States that have been added to history till then.
 ```java
 gnHistoryManager.stepIntoHistory(positionInHistory, this);
 ```
-The current state of the class will be captured temporarily and the state of the class switched to the corresponding state in history.
+The current State of the class will be captured temporarily and the State of the class switched to the corresponding State in history.
 
 The history can be stepped through backwards,
 ```java
@@ -36,7 +36,7 @@ Finally the history can be stepped out of.
 ```java
 gnHistoryManager.stepOutOfHistory(this);
 ```
-The temporarily stored state before stepping into history will be applied back to the class. 
+The temporarily stored State before stepping into history will be applied back to the class. 
 
 
 
