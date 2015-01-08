@@ -13,7 +13,7 @@ Initialize GNHistoryManagerFactory and get an instance of GNHistoryManager.
 GNHistoryManagerFactory.init(this);
 GNHistoryManager gnHistoryManager = GNHistoryManagerFactory.get();
 ```
-Somewhere in the class when the current State of the class makes sense to be captured as a part of it's History, add the current object to the History manager.
+Somewhere in the class where the current State of the class makes sense to be captured as a part of it's History, add the current object to the History manager.
 ```java
 gnHistoryManager.addHistory(this);
 ```
