@@ -1,4 +1,4 @@
-GNHistoryManager helps in storing and retrieving the History of the State of a class. You can use it to switch back and forth from History or to step through it. The History will also persist across sessions.
+GNHistoryManager helps in storing and retrieving the History of the State of a class. You can use it to switch in and out of History or to step through it. The History will also persist across sessions.
 
 ###Usage
 Mark the fields of your class representing it's State with the @GNState annotation.
